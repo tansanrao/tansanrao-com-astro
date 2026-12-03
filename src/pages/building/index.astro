@@ -5,8 +5,8 @@ import Base from "$layouts/Base.astro";
 import HomeArtwork from "$components/HomeArtwork.astro";
 import Icon from "$components/Icon.astro";
 
-const projects = (await getCollection("projects", entry => !entry.data.draft)).sort(
-	(a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime()
+const projects = (await getCollection("projects", entry => !entry.data.draft)).sort((a, b) =>
+	(b.data.startedOn ?? b.data.publishedAt.toISOString()).localeCompare(a.data.startedOn ?? a.data.publishedAt.toISOString())
 );
 const projectStatus = { "in-progress": "In progress", maintained: "Maintained", completed: "Completed", archived: "Archived" };
 ---

@@ -5,6 +5,7 @@ description: Papers keeps your research library on your own iPad and Mac, built 
 status: in-progress
 artwork: tablet
 framed: true
+startedOn: "2026-11-15"
 publishedAt: 2026-12-02T00:00:00Z
 cover:
   image: ./reader.png

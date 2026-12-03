@@ -4,6 +4,7 @@ tagline: Trace a kernel patch from its first email to mainline.
 description: Nexus KB indexes the Linux kernel mailing lists and keeps track of what happened to each patch after it was posted.
 status: maintained
 artwork: project
+startedOn: "2025-09-01"
 publishedAt: 2026-12-02T00:00:00Z
 cover:
   image: ./thread-list.png
