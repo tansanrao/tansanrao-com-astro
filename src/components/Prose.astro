@@ -4,7 +4,7 @@ import "medium-zoom/dist/style.css";
 
 interface Props extends HTMLAttributes<"div"> {
 	as?: "div" | "section" | "article";
-	variant?: "writing" | "garden" | "about" | "photography";
+	variant?: "writing" | "garden" | "about" | "photography" | "project";
 }
 const { as: Tag = "div", class: className, variant, ...attributes } = Astro.props;
 ---

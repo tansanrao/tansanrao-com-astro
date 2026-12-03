@@ -2,33 +2,77 @@
 import { getCollection } from "astro:content";
 import { Image } from "astro:assets";
 import Base from "$layouts/Base.astro";
+import HomeArtwork from "$components/HomeArtwork.astro";
+import Icon from "$components/Icon.astro";
 
 const projects = (await getCollection("projects", entry => !entry.data.draft)).sort(
 	(a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime()
 );
+const projectStatus = { "in-progress": "In progress", maintained: "Maintained", completed: "Completed", archived: "Archived" };
 ---
 
 <Base title="Building" description="Side projects, experiments, and things I’m building.">
-	<main class="flex flex-col gap-8 grow">
+	<main class="building">
 		<h1>Building</h1>
-		{projects.length === 0 && <p>Project write-ups are on their way.</p>}
-		<div class="grid gap-8 sm:grid-cols-2">
+		{projects.length === 0 && <p class="empty-message">Project write-ups are on their way.</p>}
+		<ul class="projects">
 			{
 				projects.map(({ id, data }) => (
-					<article class="flex flex-col gap-3">
-						{data.cover && <Image src={data.cover.image} alt={data.cover.alt} width={640} class="w-full h-auto" />}
-						<h2>
-							<a class="link" href={`/building/${id}`}>
-								{data.title}
-							</a>
-						</h2>
-						<>
-							<p class="text-sm text-secondary">{data.status.replaceAll("-", " ")}</p>
-							<p>{data.description}</p>
-						</>
-					</article>
+					<li>
+						<a href={`/building/${id}`} class="project">
+							<div class="project-copy">
+								{data.artwork && (
+									<div class="artwork">
+										<HomeArtwork kind={data.artwork} />
+									</div>
+								)}
+								<h2>{data.title}</h2>
+								{data.tagline && <p class="tagline">{data.tagline}</p>}
+								<p>{data.description}</p>
+								<span class="more">
+									<span class="status">{projectStatus[data.status]}</span>
+									<span class="view">
+										View project <Icon name="lucide--arrow-right" size="var(--icon-size)" />
+									</span>
+								</span>
+							</div>
+							{data.cover && (
+								<div class:list={["project-media", { framed: data.framed }]}>
+									<Image src={data.cover.image} alt={data.cover.alt} width={1400} sizes="(max-width: 899px) 100vw, 40rem" />
+								</div>
+							)}
+						</a>
+					</li>
 				))
 			}
-		</div>
+		</ul>
 	</main>
 </Base>
+
+<style>
+	@reference "../../styles/global.css";
+
+	.building { display: flex; flex-direction: column; gap: var(--space-8); overflow-wrap: anywhere; }
+	h1 { font: var(--type-page); }
+	.empty-message { color: var(--secondary-color); }
+	.projects { display: flex; flex-direction: column; gap: var(--space-8); list-style: none; padding: 0; margin: 0; }
+	.projects li + li { padding-top: var(--space-8); border-top: var(--border-width) solid var(--shadow-color); }
+	.project {
+		display: grid; gap: var(--grid-gap); align-items: center;
+		@variant md { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--space-12); }
+	}
+	.project-copy { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2); }
+	.artwork { width: var(--illustration-size); aspect-ratio: 3 / 2; margin-bottom: var(--space-2); }
+	h2 { font: var(--type-section); }
+	.tagline { font: var(--type-item); color: var(--secondary-color); }
+	.project-copy > p:not(.tagline) { color: var(--secondary-color); }
+	.more { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-4); margin-top: var(--space-2); }
+	.status { font: var(--type-meta); color: var(--secondary-color); padding: var(--space-1) var(--space-3); border-radius: var(--radius-pill); background: var(--shadow-color); }
+	.view { display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--control-size); color: var(--accent-color); font: var(--type-label); text-decoration: underline; text-underline-offset: var(--link-offset); }
+	.view :global(figure) { flex-shrink: 0; }
+	.project-media { overflow: hidden; border: var(--border-width) solid var(--shadow-color); border-radius: var(--radius-card); background: var(--block-color); }
+	.project-media.framed { overflow: visible; border: 0; border-radius: 0; background: none; }
+	.project-media :global(img) { display: block; width: 100%; height: auto; }
+	.project:hover h2 { color: var(--accent-color); }
+	.project:hover .project-media:not(.framed) { border-color: var(--accent-color); }
+</style>

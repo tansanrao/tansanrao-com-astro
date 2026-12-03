@@ -94,7 +94,7 @@ const projectPreviews = [
 			<div class="section-heading"><h2 id="home-building">Building</h2><a class="section-link" href="/building">All projects <Icon name="lucide--arrow-right" size="var(--icon-size)" /></a></div>
 			<div class="project-grid">
 				{projects.map(({ id, data }) => <a href={`/building/${id}`} class="project-card">
-					<div class="project-art">{data.cover ? <Image src={data.cover.image} alt={data.cover.alt} width={440} loading="lazy" /> : <HomeArtwork kind="project" />}</div>
+					<div class="project-art">{data.artwork || !data.cover ? <HomeArtwork kind={data.artwork ?? "project"} /> : <Image src={data.cover.image} alt={data.cover.alt} width={440} loading="lazy" />}</div>
 					<div class="project-copy"><h3>{data.title}</h3><p>{data.description}</p><span class="status">{projectStatus[data.status]}</span></div>
 				</a>)}
 				{projects.length === 0 && projectPreviews.map(project => <article class="project-card" data-placeholder>

@@ -90,13 +90,18 @@ const projects = defineCollection({
 			.object({
 				...publication,
 				title: text,
+				tagline: text.optional(), // Short product line shown under the title
 				description: text,
 				status: z.enum(["in-progress", "maintained", "completed", "archived"]),
+				artwork: z.enum(["project", "tablet"]).optional(), // Line illustration for the page and cards
+				framed: z.boolean().default(false), // Screenshots carry their own device frame, so show them without a panel
 				startedOn: date.optional(),
 				endedOn: date.optional(),
 				cover: z.object({ image: image(), alt: text }).optional(),
 				links: z.array(z.object({ label: text, url: z.url() })).default([]),
 				technologies: z.array(text).default([]),
+				steps: z.array(text).default([]), // "How it works" sequence
+				features: z.array(z.object({ label: text, title: text, description: text, image: image(), alt: text })).default([]),
 				tags,
 				relatedWriting: z.array(reference("writing")).default([])
 			})
