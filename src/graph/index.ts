@@ -5,10 +5,12 @@ import tokens from "../styles/tokens.css?raw";
 
 // The first color declarations are the light palette. Social images deliberately
 // keep one theme, independently of the browser or social platform's theme.
-function token(name: string) {
-	const value = tokens.match(new RegExp(`--${name}:\\s*([^;]+);`))?.[1];
+// Satori does not support CSS variables, so semantic roles resolve to their scale step.
+function token(name: string): string {
+	const value = tokens.match(new RegExp(`--${name}:\\s*([^;]+);`))?.[1]?.trim();
 	if (!value) throw new Error(`Missing social-image token: ${name}`);
-	return value.trim();
+	const reference = value.match(/^var\(--([\w-]+)\)$/);
+	return reference ? token(reference[1]) : value;
 }
 
 export const colors = {

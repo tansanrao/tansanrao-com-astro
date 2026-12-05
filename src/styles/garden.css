@@ -101,7 +101,7 @@
 		scroll-margin-block-start: var(--space-6);
 	}
 	.garden-link:target {
-		border-color: var(--accent-color);
+		border-color: var(--accent-border-color);
 	}
 	.garden-link-heading {
 		display: flex;

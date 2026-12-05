@@ -41,7 +41,7 @@ const { kind, tags, count, size = 24 } = Astro.props;
 	.filter-row { justify-content: space-between; }
 	button, summary, select { min-height: var(--control-size); font: var(--type-label); }
 	button, select { border: var(--border-width) solid var(--shadow-color); border-radius: var(--radius-card); padding: var(--space-2) var(--space-3); max-width: 100%; text-align: start; color: var(--secondary-color); }
-	button:hover, button[aria-pressed="true"] { color: var(--accent-color); border-color: var(--accent-color); }
+	button:hover, button[aria-pressed="true"] { color: var(--accent-color); border-color: var(--accent-border-color); }
 	button[aria-pressed="true"] { background: var(--selection-color); color: var(--primary-color); }
 	summary { cursor: pointer; padding-block: var(--space-2); }
 	.topic-filter { flex: 1 1 var(--label-width); }

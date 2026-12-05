@@ -10,7 +10,7 @@ const scene = ["landscape", "architecture", "botanical"].includes(kind);
 	{kind === "project" && <g stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
 		<g transform="rotate(-7 85 80)">
 			<rect x="12" y="22" width="137" height="116" rx="3" fill="var(--background-color)" />
-			<circle cx="26" cy="35" r="3" fill="var(--accent-color)" stroke="none" />
+			<circle cx="26" cy="35" r="3" fill="var(--accent-solid-color)" stroke="none" />
 			<circle cx="36" cy="35" r="3" fill="var(--weak-color)" stroke="none" />
 			<circle cx="46" cy="35" r="3" fill="var(--shadow-color)" stroke="none" />
 			{[57, 78, 99, 120].map(y => <><circle cx="28" cy={y} r="4" /><path d={`M42 ${y - 3}h74 M42 ${y + 3}h48`} stroke="var(--weak-color)" /></>)}
@@ -45,14 +45,14 @@ const scene = ["landscape", "architecture", "botanical"].includes(kind);
 		<path d="m46 66 51 15 102-11 M97 81l-5 30 M49 76l35 10 M48 85l34 10 M110 88l77-10" stroke="var(--weak-color)" />
 		<path d="m39 31 112-17 52 14-15 29-104 8-50-16q-5-10 5-18z" fill="var(--background-color)" />
 		<path d="m39 35 51 16 105-18 M90 51l-6 14 M44 43l29 10 M105 56l68-8" stroke="var(--weak-color)" />
-		<path d="m161 118 15-2-2 29-8-7-7 8z" fill="var(--accent-color)" />
+		<path d="m161 118 15-2-2 29-8-7-7 8z" fill="var(--accent-solid-color)" />
 	</g>}
 	{kind === "links" && <g stroke="currentColor" stroke-width="2" stroke-linejoin="round">
 		<path d="m51 38 117-10 19 107-121 14z" fill="var(--background-color)" />
 		<path d="m101 39 96 10-11 100-101-9z" fill="var(--block-color)" />
 		<path d="M78 24h99v117H78z" fill="var(--background-color)" />
 		<path d="M91 44h36 M91 57h69 M91 68h58 M91 79h65 M91 90h60 M91 101h66 M91 112h54 M91 123h33" stroke="var(--weak-color)" />
-		<path d="m154 40 4-23q2-11 10-9 8 2 5 12l-6 32q-3 9-10 7-7-2-5-11l6-31q1-4 4-3 3 0 2 5l-5 28" stroke="var(--accent-color)" stroke-width="3" />
+		<path d="m154 40 4-23q2-11 10-9 8 2 5 12l-6 32q-3 9-10 7-7-2-5-11l6-31q1-4 4-3 3 0 2 5l-5 28" stroke="var(--accent-solid-color)" stroke-width="3" />
 	</g>}
 	{kind === "landscape" && <>
 		<path fill="var(--shadow-color)" d="M0 0h240v160H0z" />

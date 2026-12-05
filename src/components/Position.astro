@@ -55,7 +55,7 @@ const { toc, series, inlineFrom = "sm", variant } = Astro.props;
 	.writing-position[data-inline-from="reader"] { inset-inline-end: var(--page-gutter); inset-block-end: var(--space-6); gap: var(--space-2); }
 	.writing-position button { width: var(--control-size); height: var(--control-size); padding: var(--space-2); border-width: var(--border-width); border-color: var(--shadow-color); border-radius: var(--radius-pill); box-shadow: none; }
 	.writing-position button:hover { color: var(--accent-color); }
-	.writing-position svg { inset: 0; width: 100%; height: 100%; color: var(--accent-color); }
+	.writing-position svg { inset: 0; width: 100%; height: 100%; color: var(--accent-solid-color); }
 </style>
 
 <figure data-position-controls hidden data-inline-from={inlineFrom} class:list={["fixed bottom-15 sm:bottom-30 flex flex-col gap-2 z-100 transition-opacity", { "writing-position": !!variant }]}>

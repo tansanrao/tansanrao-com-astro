@@ -31,7 +31,7 @@ const { reads } = Astro.props;
 	summary { display: flex; align-items: stretch; justify-content: center; width: 100%; min-height: var(--media-preview-height); cursor: pointer; list-style: none; }
 	summary::-webkit-details-marker { display: none; }
 	.book-spine { display: block; width: 100%; height: var(--media-preview-height); writing-mode: vertical-rl; padding: var(--space-4) var(--space-3); font: var(--type-label); background: var(--block-color); border: var(--border-width) solid var(--shadow-color); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-	summary:hover .book-spine { color: var(--accent-color); border-color: var(--accent-color); }
+	summary:hover .book-spine { color: var(--accent-color); border-color: var(--accent-border-color); }
 	.selected-cover { display: none; width: var(--label-width); }
 	.shelf-book[open] { width: min(var(--card-min-width), calc(100vw - 4 * var(--page-gutter))); }
 	.shelf-book[open] summary { width: var(--label-width); max-width: 100%; }

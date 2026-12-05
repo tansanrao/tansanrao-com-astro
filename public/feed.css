@@ -1,25 +1,26 @@
 @import url("/fonts/hk-grotesk.css");
 
-/* Flexoki by Steph Ango: https://stephango.com/flexoki */
+/* Radix Colors Sand and Orange: https://www.radix-ui.com/colors (MIT).
+   Static copy of the roles in src/styles/tokens.css. */
 :root {
-	--primary-color: #100f0f;
-	--remark-color: #6f6e69;
-	--background-color: #fffcf0;
-	--block-color: #f2f0e5;
-	--shadow-color: #e6e4d9;
-	--accent-color: #bc5215;
-	--selection-color: #fed3af;
+	--primary-color: #21201c; /* sand-12 */
+	--remark-color: #63635e; /* sand-11 */
+	--background-color: #fdfdfc; /* sand-1 */
+	--block-color: #f9f9f8; /* sand-2 */
+	--shadow-color: #dad9d6; /* sand-6 */
+	--accent-color: #cc4e00; /* orange-11 */
+	--selection-color: #ffd19a; /* orange-5 */
 }
 
 @media (prefers-color-scheme: dark) {
 	:root {
-		--primary-color: #cecdc3;
-		--remark-color: #878580;
-		--background-color: #100f0f;
-		--block-color: #1c1b1a;
-		--shadow-color: #282726;
-		--accent-color: #da702c;
-		--selection-color: #71320d;
+		--primary-color: #eeeeec;
+		--remark-color: #b5b3ad;
+		--background-color: #111110;
+		--block-color: #191918;
+		--shadow-color: #3b3a37;
+		--accent-color: #ffa057;
+		--selection-color: #562800;
 	}
 }
 

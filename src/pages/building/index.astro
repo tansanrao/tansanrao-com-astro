@@ -67,12 +67,12 @@ const projectStatus = { "in-progress": "In progress", maintained: "Maintained", 
 	.tagline { font: var(--type-item); color: var(--secondary-color); }
 	.project-copy > p:not(.tagline) { color: var(--secondary-color); }
 	.more { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-4); margin-top: var(--space-2); }
-	.status { font: var(--type-meta); color: var(--secondary-color); padding: var(--space-1) var(--space-3); border-radius: var(--radius-pill); background: var(--shadow-color); }
+	.status { font: var(--type-meta); color: var(--secondary-color); padding: var(--space-1) var(--space-3); border-radius: var(--radius-pill); background: var(--element-color); }
 	.view { display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--control-size); color: var(--accent-color); font: var(--type-label); text-decoration: underline; text-underline-offset: var(--link-offset); }
 	.view :global(figure) { flex-shrink: 0; }
 	.project-media { overflow: hidden; border: var(--border-width) solid var(--shadow-color); border-radius: var(--radius-card); background: var(--block-color); }
 	.project-media.framed { overflow: visible; border: 0; border-radius: 0; background: none; }
 	.project-media :global(img) { display: block; width: 100%; height: auto; }
 	.project:hover h2 { color: var(--accent-color); }
-	.project:hover .project-media:not(.framed) { border-color: var(--accent-color); }
+	.project:hover .project-media:not(.framed) { border-color: var(--accent-border-color); }
 </style>

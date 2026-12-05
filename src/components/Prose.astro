@@ -40,8 +40,8 @@ const { as: Tag = "div", class: className, variant, ...attributes } = Astro.prop
 		ul, ol { padding-inline-start: var(--space-6); }
 		li + li, li > p + p, li > :is(ul, ol) { margin-block-start: var(--space-2); }
 		.contains-task-list { list-style: none; }
-		.task-list-item input { accent-color: var(--accent-color); margin-inline-end: var(--space-2); }
-		blockquote { border-inline-start: var(--border-width) solid var(--accent-color); padding-inline-start: var(--space-6); color: var(--secondary-color); }
+		.task-list-item input { accent-color: var(--accent-solid-color); margin-inline-end: var(--space-2); }
+		blockquote { border-inline-start: var(--border-width) solid var(--accent-border-color); padding-inline-start: var(--space-6); color: var(--secondary-color); }
 		blockquote > * + * { margin-block-start: var(--space-4); }
 		code, pre, kbd { font: var(--type-code); }
 		:not(pre) > code, kbd { background: var(--block-color); border-radius: var(--radius-card); padding-inline: var(--space-1); }
@@ -64,7 +64,7 @@ const { as: Tag = "div", class: className, variant, ...attributes } = Astro.prop
 		[data-footnote-backref] { display: inline-flex; align-items: center; justify-content: center; min-width: var(--control-size); min-height: var(--control-size); }
 		.markdown-alert { border: var(--border-width) solid var(--shadow-color); border-radius: var(--radius-card); padding: var(--card-padding); background: var(--block-color); }
 		.markdown-alert > * + * { margin-block-start: var(--space-2); }
-		.markdown-alert-title { display: flex; align-items: center; gap: var(--space-2); font: var(--type-body-strong); color: var(--accent-color); }
+		.markdown-alert-title { display: flex; align-items: center; gap: var(--space-2); font: var(--type-body-strong); color: var(--warning-color); }
 		.markdown-alert-title svg { width: var(--icon-size); height: var(--icon-size); flex-shrink: 0; }
 		.markdown-alert-caution .markdown-alert-title { color: var(--error-color); }
 		.markdown-alert-tip .markdown-alert-title { color: var(--success-color); }

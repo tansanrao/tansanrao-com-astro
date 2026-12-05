@@ -1,43 +1,97 @@
-/* Flexoki by Steph Ango: https://stephango.com/flexoki (MIT).
-   Base mappings follow bg/bg-2, tx/tx-2/tx-3 and ui.
-   Orange uses 600 in light mode and 400 in dark mode. */
+/* Radix Colors v3.0.0 by WorkOS: https://www.radix-ui.com/colors (MIT).
+   Sand is the gray that pairs naturally with the Orange accent. Status colors use
+   Radix's utility scales: red (error), grass (success), amber (warning), blue
+   (info), and purple (important). */
 :root,
 [data-theme="light"] {
-	--primary-color: #100f0f;
-	--secondary-color: #6f6e69;
-	--remark-color: #6f6e69;
-	--weak-color: #b7b5ac;
-	--background-color: #fffcf0;
-	--block-color: #f2f0e5;
-	--shadow-color: #e6e4d9;
-	--accent-color: #bc5215;
-	--selection-color: #fed3af;
-	--error-color: #af3029;
-	--success-color: #66800b;
-	--info-color: #205ea6;
-	--important-color: #5e409d;
-	--overlay-color: rgba(16, 15, 15, 0.38);
+	--sand-1: #fdfdfc;
+	--sand-2: #f9f9f8;
+	--sand-3: #f1f0ef;
+	--sand-4: #e9e8e6;
+	--sand-5: #e2e1de;
+	--sand-6: #dad9d6;
+	--sand-7: #cfceca;
+	--sand-8: #bcbbb5;
+	--sand-9: #8d8d86;
+	--sand-10: #82827c;
+	--sand-11: #63635e;
+	--sand-12: #21201c;
+	--orange-1: #fefcfb;
+	--orange-2: #fff7ed;
+	--orange-3: #ffefd6;
+	--orange-4: #ffdfb5;
+	--orange-5: #ffd19a;
+	--orange-6: #ffc182;
+	--orange-7: #f5ae73;
+	--orange-8: #ec9455;
+	--orange-9: #f76b15;
+	--orange-10: #ef5f00;
+	--orange-11: #cc4e00;
+	--orange-12: #582d1d;
+	--red-11: #ce2c31;
+	--grass-11: #2a7e3b;
+	--amber-11: #ab6400;
+	--blue-11: #0d74ce;
+	--purple-11: #8145b5;
+	--overlay-color: rgba(0, 0, 0, 0.4); /* black-a6 */
 }
 
 [data-theme="dark"] {
-	--primary-color: #cecdc3;
-	--secondary-color: #878580;
-	--remark-color: #878580;
-	--weak-color: #575653;
-	--background-color: #100f0f;
-	--block-color: #1c1b1a;
-	--shadow-color: #282726;
-	--accent-color: #da702c;
-	--selection-color: #71320d;
-	--error-color: #d14d41;
-	--success-color: #879a39;
-	--info-color: #4385be;
-	--important-color: #8b7ec8;
-	--overlay-color: rgba(16, 15, 15, 0.72);
+	--sand-1: #111110;
+	--sand-2: #191918;
+	--sand-3: #222221;
+	--sand-4: #2a2a28;
+	--sand-5: #31312e;
+	--sand-6: #3b3a37;
+	--sand-7: #494844;
+	--sand-8: #62605b;
+	--sand-9: #6f6d66;
+	--sand-10: #7c7b74;
+	--sand-11: #b5b3ad;
+	--sand-12: #eeeeec;
+	--orange-1: #17120e;
+	--orange-2: #1e160f;
+	--orange-3: #331e0b;
+	--orange-4: #462100;
+	--orange-5: #562800;
+	--orange-6: #66350c;
+	--orange-7: #7e451d;
+	--orange-8: #a35829;
+	--orange-9: #f76b15;
+	--orange-10: #ff801f;
+	--orange-11: #ffa057;
+	--orange-12: #ffe0c2;
+	--red-11: #ff9592;
+	--grass-11: #71d083;
+	--amber-11: #ffca16;
+	--blue-11: #70b8ff;
+	--purple-11: #d19dff;
+	--overlay-color: rgba(0, 0, 0, 0.6); /* black-a8 */
 }
 
+/* Semantic roles, by Radix step: https://www.radix-ui.com/colors/docs/palette-composition/understanding-the-scale */
 :root {
-	--drop-shadow-color: rgba(16, 15, 15, 0.1);
+	--background-color: var(--sand-1); /* 1: app background */
+	--block-color: var(--sand-2); /* 2: subtle background: code, tables, cards */
+	--element-color: var(--sand-3); /* 3: UI element background, such as pills */
+	--shadow-color: var(--sand-6); /* 6: separators and non-interactive borders */
+	--weak-color: var(--sand-8); /* 8: interactive borders, disabled text, artwork strokes */
+	--secondary-color: var(--sand-11); /* 11: low-contrast text */
+	--remark-color: var(--sand-11);
+	--primary-color: var(--sand-12); /* 12: high-contrast text */
+
+	--selection-color: var(--orange-5); /* 5: selected UI element background */
+	--accent-border-color: var(--orange-8); /* 8: hovered or selected borders, focus rings */
+	--accent-solid-color: var(--orange-9); /* 9: solid backgrounds, indicators, artwork */
+	--accent-contrast-color: #fff; /* text on Orange 9 */
+	--accent-color: var(--orange-11); /* 11: links and accent text */
+
+	--error-color: var(--red-11);
+	--success-color: var(--grass-11);
+	--warning-color: var(--amber-11);
+	--info-color: var(--blue-11);
+	--important-color: var(--purple-11);
+	--drop-shadow-color: rgba(0, 0, 0, 0.1); /* black-a2 */
 
 	/* Spacing scale: 4, 8, 12, 16, 24, 32, 48, 64, 96 at the default root size. */
 	--space-1: 0.25rem;

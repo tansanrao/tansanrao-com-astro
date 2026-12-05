@@ -172,13 +172,13 @@ const projectPreviews = [
 	.writing-row:hover, .garden-row[href]:hover, .garden-label:hover, figcaption a:hover { color: var(--accent-color); }
 	.project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--card-min-width)), 1fr)); gap: var(--grid-gap); }
 	.project-card { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--space-4); border: var(--border-width) solid var(--shadow-color); border-radius: var(--radius-card); padding: var(--card-padding); min-width: 0; }
-	.project-card[href]:hover { border-color: var(--accent-color); }
+	.project-card[href]:hover { border-color: var(--accent-border-color); }
 	.project-art { flex: 1 1 var(--illustration-size); height: var(--illustration-size); align-self: center; }
 	.project-art :global(img) { width: 100%; height: 100%; object-fit: contain; }
 	.project-copy { display: flex; flex: 2 1 var(--label-width); flex-direction: column; align-items: flex-start; gap: var(--space-2); min-width: 0; }
 	.project-copy h3, .garden-label h3 { font: var(--type-item); }
 	.project-copy p, .status, figcaption, .preview-note, .empty-message { color: var(--secondary-color); }
-	.status { font: var(--type-meta); padding: var(--space-1) var(--space-3); border-radius: var(--radius-pill); background: var(--shadow-color); margin-top: var(--space-2); }
+	.status { font: var(--type-meta); padding: var(--space-1) var(--space-3); border-radius: var(--radius-pill); background: var(--element-color); margin-top: var(--space-2); }
 	.photo-grid {
 		display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--grid-gap);
 	}

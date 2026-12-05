@@ -296,8 +296,8 @@
 				background-color 0.15s ease-in-out;
 
 			&:hover {
-				color: var(--background-color);
-				background-color: var(--accent-color);
+				color: var(--accent-contrast-color);
+				background-color: var(--accent-solid-color);
 				a {
 					color: inherit;
 				}
@@ -347,8 +347,8 @@
 							background-color 0.15s ease-in-out;
 
 						&:hover {
-							color: var(--background-color);
-							background-color: var(--accent-color);
+							color: var(--accent-contrast-color);
+							background-color: var(--accent-solid-color);
 						}
 					}
 				}
@@ -369,7 +369,7 @@
 		}
 
 		.markdown-alert-warning {
-			--alert-color: var(--accent-color);
+			--alert-color: var(--warning-color);
 		}
 
 		.markdown-alert-caution {

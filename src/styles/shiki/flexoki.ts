@@ -3,21 +3,21 @@ export const flexokiLightTheme = {
 	type: "light" as const,
 	semanticHighlighting: true,
 	colors: {
-		"editor.background": "#F2F0E5",
-		"editor.foreground": "#100F0F"
+		"editor.background": "#F9F9F8",
+		"editor.foreground": "#21201C"
 	},
 	settings: [
 		{
 			settings: {
-				background: "#F2F0E5",
-				foreground: "#100F0F"
+				background: "#F9F9F8",
+				foreground: "#21201C"
 			}
 		},
 		{
 			name: "plain",
 			scope: ["source", "text", "meta.embedded"],
 			settings: {
-				foreground: "#100F0F"
+				foreground: "#21201C"
 			}
 		},
 		{
@@ -76,7 +76,7 @@ export const flexokiLightTheme = {
 			name: "variables",
 			scope: ["variable", "identifier", "support.variable"],
 			settings: {
-				foreground: "#100F0F"
+				foreground: "#21201C"
 			}
 		},
 		{
@@ -122,21 +122,21 @@ export const flexokiDarkTheme = {
 	type: "dark" as const,
 	semanticHighlighting: true,
 	colors: {
-		"editor.background": "#1C1B1A",
-		"editor.foreground": "#CECDC3"
+		"editor.background": "#191918",
+		"editor.foreground": "#EEEEEC"
 	},
 	settings: [
 		{
 			settings: {
-				background: "#1C1B1A",
-				foreground: "#CECDC3"
+				background: "#191918",
+				foreground: "#EEEEEC"
 			}
 		},
 		{
 			name: "plain",
 			scope: ["source", "text", "meta.embedded"],
 			settings: {
-				foreground: "#CECDC3"
+				foreground: "#EEEEEC"
 			}
 		},
 		{
@@ -195,7 +195,7 @@ export const flexokiDarkTheme = {
 			name: "variables",
 			scope: ["variable", "identifier", "support.variable"],
 			settings: {
-				foreground: "#CECDC3"
+				foreground: "#EEEEEC"
 			}
 		},
 		{
