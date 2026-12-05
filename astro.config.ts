@@ -6,7 +6,6 @@ import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 
 import { markdownHastPlugins, markdownMdastPlugins } from "./src/lib/markdown/plugins";
-import { flexokiDarkTheme, flexokiLightTheme } from "./src/styles/shiki/flexoki";
 
 const buildTimestampUtc = new Date().toISOString();
 
@@ -42,8 +41,8 @@ export default defineConfig({
 		shikiConfig: {
 			defaultColor: false,
 			themes: {
-				light: /** @type {import('astro').MarkdownShikiConfig['themes']['light']} */ (flexokiLightTheme),
-				dark: /** @type {import('astro').MarkdownShikiConfig['themes']['dark']} */ (flexokiDarkTheme)
+				light: "github-light",
+				dark: "github-dark"
 			}
 		}
 	},

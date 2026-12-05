@@ -20,12 +20,13 @@
   10000-99999: Frame
 */
 
+/* Shiki's GitHub themes color the tokens; code blocks keep the site's subtle surface. */
 :root,
 [data-theme="light"] {
 	.astro-code,
 	.astro-code span {
 		color: var(--shiki-light) !important;
-		background-color: var(--shiki-light-bg) !important;
+		background-color: var(--block-color) !important;
 	}
 }
 
@@ -33,7 +34,7 @@
 	.astro-code,
 	.astro-code span {
 		color: var(--shiki-dark) !important;
-		background-color: var(--shiki-dark-bg) !important;
+		background-color: var(--block-color) !important;
 	}
 }
 
