@@ -47,8 +47,8 @@ const { as: Tag = "div", class: className, variant, ...attributes } = Astro.prop
 		:not(pre) > code, kbd { background: var(--block-color); border-radius: var(--radius-card); padding-inline: var(--space-1); }
 		pre { max-width: 100%; overflow-x: auto; padding: var(--space-4); border-radius: var(--radius-card); }
 		pre > code { display: block; min-width: max-content; }
-		.code-container { display: flex; flex-direction: column; min-width: 0; border: var(--border-width) solid var(--shadow-color); border-radius: var(--radius-card); background: var(--block-color); }
-		.code-copy-button { order: -1; display: inline-flex; align-items: center; justify-content: center; align-self: flex-end; width: var(--control-size); height: var(--control-size); margin: var(--space-1); color: var(--secondary-color); }
+		.code-container { position: relative; min-width: 0; border: var(--border-width) solid var(--shadow-color); border-radius: var(--radius-card); background: var(--block-color); }
+		.code-copy-button { position: absolute; inset-block-start: 0; inset-inline-end: 0; display: inline-flex; align-items: center; justify-content: center; width: var(--control-size); height: var(--control-size); border-radius: var(--radius-card); background: var(--block-color); color: var(--secondary-color); }
 		.code-copy-button svg { width: var(--icon-size); height: var(--icon-size); }
 		.code-copy-button .done-icon, .code-copy-button.code-copied .copy-icon { display: none; }
 		.code-copy-button.code-copied .done-icon { display: block; }
